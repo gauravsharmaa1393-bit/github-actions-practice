@@ -21,3 +21,5 @@ jobs:
 
       - name: List Files
         run: ls -la
+      - name: My DevOps Practice
+        run: echo "I am learning GitHub Actions CI/CD"
