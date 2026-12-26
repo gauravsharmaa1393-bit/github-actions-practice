@@ -1,0 +1,23 @@
+name: My First GitHub Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello! My First GitHub Pipeline"
+
+      - name: Check Date
+        run: date
+
+      - name: Check Current Directory
+        run: pwd
+
+      - name: List Files
+        run: ls -la
